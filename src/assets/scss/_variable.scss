@@ -1,0 +1,20 @@
+$blue: #008cff;
+$blue2: #0065be;
+$gray: #7c7c7c;
+// $black: #0b0b0b;
+$black: #0a0a0a;
+$white: #ffffff;
+$cream: #efedea;
+$yellow: #fcaf17;
+// $yellow: #eefb13;
+$purple: #b839c6;
+$green: #02aa98;
+
+@keyframes sdc-rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-360deg);
+  }
+}

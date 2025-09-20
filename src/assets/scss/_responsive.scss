@@ -1,0 +1,172 @@
+@use "./variable" as *;
+
+@media screen and (min-width: 1400px) {
+  .container {
+    max-width: 80rem !important;
+    padding: 0px 1rem;
+  }
+  .home_banner .swiper-button {
+    &-prev {
+      left: 5pc;
+    }
+    &-next {
+      right: 5pc;
+    }
+  }
+}
+
+@media screen and (max-width: 1323px) {
+  .swiper-pl {
+    padding-left: 1rem !important;
+  }
+  [class*="container"] {
+    padding-left: 1pc;
+    padding-right: 1pc;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .home_banner .swiper-button {
+    &-prev {
+      left: 3pc;
+    }
+    &-next {
+      right: 3pc;
+    }
+  }
+}
+
+@media screen and (min-width: 1023px) {
+  .services {
+    .active {
+      width: 300px;
+      z-index: 33 !important;
+      flex-grow: 1.3;
+      background-color: $cream;
+      // box-shadow: inset 0 0 0 2000px #0000009d;
+      color: black;
+      .hid-btn {
+        display: block !important;
+      }
+      // .num {
+      //   color: black !important;
+      //   opacity: 1 !important;
+      // }
+    }
+    .active:not(:first-child) {
+      margin-left: -1% !important;
+    }
+    .active,
+    .inactive,
+    .box {
+      transition: all 0.5s ease;
+    }
+    .box {
+      flex: 1;
+      transition: all 0.5s;
+      border: 1px solid $cream;
+
+      &:hover {
+        margin-left: -1% !important;
+        // color: #fff;
+        background-position: right;
+      }
+      .inner {
+        border-radius: inherit;
+      }
+
+      &:not(:first-child) {
+        margin-left: -10%;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  h1 {
+    font-size: 35px;
+  }
+  .all-project-btn {
+    height: 150px;
+    width: 150px;
+    font-size: clamp(16px, 2vw, 28px);
+    padding: 10px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  /* Margin Y (top and bottom) */
+  [class*="my-24"],
+  [class*="my-28"] {
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+  }
+
+  /* Margin Top */
+  [class*="mt-24"],
+  [class*="mt-28"] {
+    margin-top: 4rem;
+  }
+
+  /* Margin Bottom */
+  [class*="mb-24"],
+  [class*="mb-28"] {
+    margin-bottom: 4rem;
+  }
+
+  /* Padding Y (top and bottom) */
+  [class*="py-24"],
+  [class*="py-28"] {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  /* Padding Top */
+  [class*="pt-24"],
+  [class*="pt-28"] {
+    padding-top: 4rem;
+  }
+
+  /* Padding Bottom */
+  [class*="pb-24"],
+  [class*="pb-28"] {
+    padding-bottom: 4rem;
+  }
+
+  .btn {
+    padding: 13px 1.8pc;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 15px;
+  }
+  h1 {
+    font-size: 28px;
+  }
+  .custom-heading h2 {
+    font-size: 18px;
+    margin-bottom: 1pc;
+    b,
+    strong {
+      display: inline-block;
+      width: max-content;
+      &::before {
+        bottom: 0;
+      }
+    }
+  }
+  .home_banner .swiper-button {
+    &-prev,
+    &-next {
+      svg {
+        width: 12px;
+      }
+    }
+  }
+  .swiper-button {
+    &-prev,
+    &-next {
+      width: 30px;
+      height: 30px;
+    }
+  }
+}
